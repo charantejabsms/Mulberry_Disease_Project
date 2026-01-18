@@ -1,0 +1,8 @@
+tensorflow
+kaggle
+opencv-python
+matplotlib
+pandas
+numpy
+python-dotenv
+scipy
